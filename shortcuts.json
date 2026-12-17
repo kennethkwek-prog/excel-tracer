@@ -1,0 +1,12 @@
+{
+  "actions": [
+    { "id": "XTR_PRECEDENTS", "type": "ExecuteFunction", "name": "Trace precedents" },
+    { "id": "XTR_DEPENDENTS", "type": "ExecuteFunction", "name": "Trace dependents" },
+    { "id": "XTR_CLEAR", "type": "ExecuteFunction", "name": "Clear trace arrows and highlights" }
+  ],
+  "shortcuts": [
+    { "action": "XTR_PRECEDENTS", "key": { "default": "Ctrl+Alt+P", "mac": "Command+Option+P" } },
+    { "action": "XTR_DEPENDENTS", "key": { "default": "Ctrl+Alt+D", "mac": "Command+Option+D" } },
+    { "action": "XTR_CLEAR", "key": { "default": "Ctrl+Alt+X", "mac": "Command+Option+X" } }
+  ]
+}

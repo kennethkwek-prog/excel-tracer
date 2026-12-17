@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta http-equiv="X-UA-Compatible" content="IE=Edge">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Excel Tracer</title>
+  <script src="https://appsforoffice.microsoft.com/lib/1/hosted/office.js"></script>
+  <link rel="stylesheet" href="taskpane.css">
+</head>
+<body>
+  <header>
+    <div class="modes" role="tablist">
+      <button id="btnPrec" class="mode active" title="Trace precedents (Ctrl+Alt+P)">Precedents</button>
+      <button id="btnDep" class="mode" title="Trace dependents (Ctrl+Alt+D)">Dependents</button>
+    </div>
+    <div class="actions">
+      <button id="btnBack" title="Back to previous cell (Backspace)" disabled>&larr; Back</button>
+      <button id="btnClear" title="Clear arrows and highlights (Ctrl+Alt+X)">Clear</button>
+    </div>
+  </header>
+
+  <section id="origin" class="origin empty">
+    <div class="origin-addr">Select a cell and choose Precedents or Dependents.</div>
+    <div class="origin-formula"></div>
+    <div class="origin-value"></div>
+  </section>
+
+  <div class="options">
+    <label><input type="checkbox" id="chkFollow"> Follow selection</label>
+    <label><input type="checkbox" id="chkDraw" checked> Arrows &amp; highlights</label>
+  </div>
+
+  <div id="listHeader" class="list-header"></div>
+  <ul id="list" tabindex="0" aria-label="Traced cells"></ul>
+
+  <p class="hint">&uarr;/&darr; move &middot; Enter go &amp; trace from there &middot; Click go to cell &middot; Backspace back</p>
+  <footer id="status"></footer>
+
+  <script src="taskpane.js"></script>
+</body>
+</html>

@@ -1,0 +1,50 @@
+* { box-sizing: border-box; }
+body {
+  margin: 0; padding: 10px;
+  font-family: "Segoe UI", -apple-system, BlinkMacSystemFont, sans-serif;
+  font-size: 12px; color: #1f2328; background: #fff;
+}
+header { display: flex; justify-content: space-between; gap: 6px; flex-wrap: wrap; }
+button {
+  font: inherit; padding: 4px 10px; border: 1px solid #c8ccd1; background: #f6f8fa;
+  border-radius: 4px; cursor: pointer;
+}
+button:hover:not(:disabled) { background: #eaeef2; }
+button:disabled { opacity: .45; cursor: default; }
+.modes { display: flex; }
+.modes .mode { border-radius: 0; }
+.modes .mode:first-child { border-radius: 4px 0 0 4px; }
+.modes .mode:last-child { border-radius: 0 4px 4px 0; border-left: none; }
+.mode.active { background: #1f6feb; color: #fff; border-color: #1f6feb; }
+#btnDep.active { background: #d9480f; border-color: #d9480f; }
+.actions { display: flex; gap: 4px; }
+
+.origin { margin-top: 10px; padding: 8px; border-radius: 6px; background: #f1f8f2; border: 1px solid #b7e1bf; }
+.origin.empty { background: #f6f8fa; border-color: #e1e4e8; color: #57606a; }
+.origin-addr { font-weight: 600; }
+.origin-formula, .item-formula {
+  font-family: Consolas, "SF Mono", Menlo, monospace; font-size: 11px; color: #57606a;
+  word-break: break-all; margin-top: 2px;
+}
+.origin-value { margin-top: 2px; }
+
+.options { display: flex; gap: 12px; margin: 8px 0 4px; color: #57606a; }
+.options input { vertical-align: -2px; }
+
+.list-header { font-weight: 600; margin-top: 6px; color: #57606a; }
+#list { list-style: none; margin: 4px 0 0; padding: 0; outline: none; border-top: 1px solid #e1e4e8; }
+#list li { padding: 6px 6px; border-bottom: 1px solid #eef0f2; cursor: pointer; }
+#list li:hover { background: #f6f8fa; }
+#list li.sel { background: #ddf4ff; box-shadow: inset 3px 0 0 #1f6feb; }
+#list:focus li.sel { background: #cae8ff; }
+.item-top { display: flex; justify-content: space-between; gap: 8px; }
+.item-addr { font-weight: 600; }
+.item-val { color: #1f2328; text-align: right; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; max-width: 55%; }
+.tag { display: inline-block; font-size: 10px; padding: 0 5px; border-radius: 8px; margin-left: 4px; font-weight: 400; vertical-align: 1px; }
+.tag.off { background: #fff1e5; color: #9a3412; }
+.tag.block { background: #eef2ff; color: #3730a3; }
+.empty-list { color: #57606a; padding: 8px 2px; }
+
+.hint { color: #8c959f; font-size: 11px; margin: 8px 0 0; }
+#status { margin-top: 6px; min-height: 16px; color: #57606a; font-size: 11px; }
+#status.err { color: #cf222e; }
